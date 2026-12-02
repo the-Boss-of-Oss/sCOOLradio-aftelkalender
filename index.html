@@ -155,6 +155,23 @@ footer{
   padding:28px 16px 32px;
   font-size:.85rem;
 }
+footer .links{
+  margin-top:14px;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+footer .links a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:600;
+  padding:8px 18px;
+  border-radius:99px;
+  border:2px solid var(--pink);
+  transition:background .2s;
+}
+footer .links a:hover{background:var(--pink)}
 footer .credits{margin-top:6px;color:var(--yellow);font-weight:600}
 
 @media (prefers-reduced-motion:reduce){
@@ -190,6 +207,10 @@ footer .credits{margin-top:6px;color:var(--yellow);font-weight:600}
 
 <footer>
   <div>sCOOLradio aftelpagina</div>
+  <nav class="links">
+    <a href="https://tbl.hethooghuis.nl/" target="_blank" rel="noopener">tbl.hethooghuis.nl</a>
+    <a href="https://scoolradio.nl" target="_blank" rel="noopener">scoolradio.nl</a>
+  </nav>
   <div class="credits">Gemaakt door Jason Kruger (1Gb) en Dex Suppers (1HVb)</div>
 </footer>
 
